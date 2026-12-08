@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastSynced": "2026-09-13T13:40:58.877Z",
+  "lastSynced": "2026-12-08T16:42:26.973Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -12,6 +12,17 @@
         "java"
       ],
       "lastSolvedAt": "2026-09-13T13:40:58.877Z"
+    },
+    "Q0.143": {
+      "questionId": "Q0.143",
+      "title": "Read and Print Array Elements",
+      "category": "General",
+      "difficulty": "Medium",
+      "folderPath": "Problems/general/q0-143-read-and-print-array-elements",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-08T16:42:26.973Z"
     }
   }
 }

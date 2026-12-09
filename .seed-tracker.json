@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastSynced": "2026-12-09T01:02:52.035Z",
+  "lastSynced": "2026-12-09T01:10:47.111Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -45,6 +45,17 @@
         "python"
       ],
       "lastSolvedAt": "2026-12-09T01:02:52.035Z"
+    },
+    "ADVPPY182": {
+      "questionId": "ADVPPY182",
+      "title": "Implement a Prime Iterator",
+      "category": "Iterators",
+      "difficulty": "Medium",
+      "folderPath": "Problems/iterators/advppy182-implement-a-prime-iterator",
+      "languages": [
+        "python"
+      ],
+      "lastSolvedAt": "2026-12-09T01:10:47.111Z"
     }
   }
 }

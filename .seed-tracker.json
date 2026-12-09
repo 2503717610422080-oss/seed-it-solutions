@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastSynced": "2026-12-08T16:42:26.973Z",
+  "lastSynced": "2026-12-09T00:51:37.758Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -23,6 +23,17 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-08T16:42:26.973Z"
+    },
+    "ADVPPY177": {
+      "questionId": "ADVPPY177",
+      "title": "Build a Custom Iterator",
+      "category": "Iterators",
+      "difficulty": "Easy",
+      "folderPath": "Problems/iterators/advppy177-build-a-custom-iterator",
+      "languages": [
+        "python"
+      ],
+      "lastSolvedAt": "2026-12-09T00:51:37.758Z"
     }
   }
 }
